@@ -1,0 +1,11 @@
+# acme-orders: pinned dependencies (deliberately old, for the demo)
+Flask==2.3.2
+Werkzeug==2.3.6
+Jinja2==3.1.2
+PyYAML==5.3.1
+Pillow==10.0.0
+requests==2.28.2
+urllib3==1.26.15
+PyJWT==2.3.0
+paramiko==3.3.1
+setuptools==65.5.0
